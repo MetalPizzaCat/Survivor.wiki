@@ -1,4 +1,8 @@
 # Formulas used in game
+This page shows code that is used to calculate diiferent things in game, with some explanation<br/>
+### Why look at this page?
+This page has same code as code in repo but with explantions and without need to search through files
+***
 
 ## Power output for generator
     CurrentPowerOutput = Fuel.FuelEfficiency * ItemMass;
@@ -14,6 +18,8 @@
 			return;
 		}
 
+
+***
 
 ## Power distribution
 ### go through list of connected actors and call for their update<br/>
@@ -66,3 +72,8 @@
 		return 0.0f;
 	}
 }
+
+
+***
+
+
