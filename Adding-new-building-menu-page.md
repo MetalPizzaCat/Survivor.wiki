@@ -6,6 +6,6 @@
 
 4. if step _1_ went without problems swith `E_SegmentType` should include your name of the page you need
 
-5. Create this, but replace `Menu` with class that you need ![menu widget creation](bp_1.pnghttps://github.com/CreativeMetalCat/WikiPictures/blob/master/bp_1.png)
+5. Create this, but replace `Menu` with class that you need ![menu widget creation](https://github.com/CreativeMetalCat/WikiPictures/blob/master/bp_1.png)
 
 
