@@ -3,7 +3,15 @@ This page shows code that is used to calculate diiferent things in game, with so
 ### Why look at this page?
 This page has same code as code in repo but with explantions and without need to search through files
 ***
-
+### Contents
+* [Power Output for generator](https://github.com/CreativeMetalCat/Survivor/wiki/Code-Snippets/_edit#power-output-for-generator)
+* [Power Distribution](https://github.com/CreativeMetalCat/Survivor/wiki/Code-Snippets/_edit#power-distribution)
+* [Adding Items](https://github.com/CreativeMetalCat/Survivor/wiki/Code-Snippets/_edit#adding-items)
+* [Removing Items](https://github.com/CreativeMetalCat/Survivor/wiki/Code-Snippets/_edit#removing-items)
+* [Dropping Items](https://github.com/CreativeMetalCat/Survivor/wiki/Code-Snippets/_edit#dropping-items)
+* [Setting Current Tool](https://github.com/CreativeMetalCat/Survivor/wiki/Code-Snippets/_edit#tool-add)
+* [Removing Tool](https://github.com/CreativeMetalCat/Survivor/wiki/Code-Snippets/_edit#tool-remove)
+* [Dropping Tool](https://github.com/CreativeMetalCat/Survivor/wiki/Code-Snippets/_edit#tool-drop)
 ## Power output for generator
     CurrentPowerOutput = Fuel.FuelEfficiency * ItemMass;
     if (CurrentPowerOutput > MaxPowerOutput) { CurrentPowerOutput = MaxPowerOutput; }
@@ -270,8 +278,8 @@ This function also moves already equipt tool to the inventory
 ***
 ## Tool drop
 ### Note
-   bool UInventoryComponent::DropTool(FItemInfo info)
-   {
+    bool UInventoryComponent::DropTool(FItemInfo info)
+    {
     if (!bHasTool) { return false; }
     else
     {
